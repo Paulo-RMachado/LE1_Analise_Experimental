@@ -1,0 +1,48 @@
+Configuracao
+- elementos_por_lista=50000
+- testes_principais=20
+- testes_capacidade_inicial=10
+- acessos_aleatorios_q5=10000
+
+Q1 - insercao_final
+- ArrayList_media_ms=0.765535
+- LinkedList_media_ms=1.558190
+- mais_rapida=ArrayList
+- fator_vezes=2.035426
+
+Q1 - capacidade_inicial_arraylist
+- cap_10_media_ms=0.311120
+- cap_1000_media_ms=0.275440
+- cap_100000_media_ms=0.338350
+- mais_rapida=ArrayList(cap=1000)
+
+Q2 - insercao_indice_aleatorio
+- ArrayList_media_ms=48.398505
+- LinkedList_media_ms=3008.807700
+- mais_rapida=ArrayList
+- fator_vezes=62.167369
+
+Q3 - remocao_primeiro
+- ArrayList_media_ms=69.575745
+- LinkedList_media_ms=0.790010
+- mais_rapida=LinkedList
+- fator_vezes=88.069448
+
+Q3 - remocao_ultimo
+- ArrayList_media_ms=0.727770
+- LinkedList_media_ms=0.856335
+- mais_rapida=ArrayList
+- fator_vezes=1.176656
+
+Q4 - remocao_indice_aleatorio
+- ArrayList_media_ms=35.482080
+- LinkedList_media_ms=547.336015
+- mais_rapida=ArrayList
+- fator_vezes=15.425703
+
+Q5 - acesso_aleatorio_10000
+- ArrayList_media_ms=0.248080
+- LinkedList_media_ms=151.132140
+- mais_rapida=ArrayList
+- fator_vezes=609.207272
+

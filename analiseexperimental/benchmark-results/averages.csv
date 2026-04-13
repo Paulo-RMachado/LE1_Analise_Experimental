@@ -1,0 +1,16 @@
+question,scenario,structure,trials,avg_ns,avg_ms
+Q1,insercao_final,ArrayList,20,765535.000000,0.765535
+Q1,insercao_final,LinkedList,20,1558190.000000,1.558190
+Q1,arraylist_capacidade_inicial_10,ArrayList(cap=10),10,311120.000000,0.311120
+Q1,arraylist_capacidade_inicial_1000,ArrayList(cap=1000),10,275440.000000,0.275440
+Q1,arraylist_capacidade_inicial_100000,ArrayList(cap=100000),10,338350.000000,0.338350
+Q2,insercao_indice_aleatorio,ArrayList,20,48398505.000000,48.398505
+Q2,insercao_indice_aleatorio,LinkedList,20,3008807700.000000,3008.807700
+Q3,remocao_primeiro,ArrayList,20,69575745.000000,69.575745
+Q3,remocao_primeiro,LinkedList,20,790010.000000,0.790010
+Q3,remocao_ultimo,ArrayList,20,727770.000000,0.727770
+Q3,remocao_ultimo,LinkedList,20,856335.000000,0.856335
+Q4,remocao_indice_aleatorio,ArrayList,20,35482080.000000,35.482080
+Q4,remocao_indice_aleatorio,LinkedList,20,547336015.000000,547.336015
+Q5,acesso_aleatorio_10000,ArrayList,20,248080.000000,0.248080
+Q5,acesso_aleatorio_10000,LinkedList,20,151132140.000000,151.132140
